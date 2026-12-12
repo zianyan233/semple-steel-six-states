@@ -1,0 +1,58 @@
+{
+  "status": "SOLVED",
+  "headline": "The six-state Semple–Steel threshold is 19. The new all-n upper bound is kernel-checked, and the lower bounds are published.",
+  "theorems": [
+    "SempleSix.upper_six: every binary phylogenetic tree on n >= 19 taxa is defined by a family of ceil((n-3)/5) characters, each with at most six states.",
+    "SempleSix.optimalPaint: for every n >= 19 the optimal cut-colouring has the universal common-bag property.",
+    "SempleSix.Branch.base_certificate: a 30-profile, 145-transition structural induction proves every one of the five base sizes without trusted external enumeration.",
+    "Together with the published Semple–Steel counting bound and the known 18-leaf snowflake obstruction, these imply n6 = 19."
+  ],
+  "lean_files": [
+    "lean/BaseGraph.lean",
+    "lean/Branch.lean",
+    "lean/BranchCover.lean",
+    "lean/BranchModel.lean",
+    "lean/Closure.lean",
+    "lean/ColorGraph.lean",
+    "lean/Contract.lean",
+    "lean/ContractLabels.lean",
+    "lean/ContractPaint.lean",
+    "lean/ContractValence.lean",
+    "lean/DP.lean",
+    "lean/DPBases.lean",
+    "lean/DPTable.lean",
+    "lean/DPTools.lean",
+    "lean/Definition.lean",
+    "lean/Eligible.lean",
+    "lean/ForestMatching.lean",
+    "lean/GraphAddress.lean",
+    "lean/GraphModel.lean",
+    "lean/GraphParent.lean",
+    "lean/Lift.lean",
+    "lean/LiftGraph.lean",
+    "lean/ParentGraph.lean",
+    "lean/Ports.lean",
+    "lean/SixStates.lean",
+    "lean/ThresholdArithmetic.lean",
+    "lean/Upper.lean"
+  ],
+  "verify_cmd": "bash verification/verify.sh /path/to/prebuilt/mathlib4",
+  "lean": "4.25.0",
+  "mathlib": "1ccd71f89cbbd82ae7d097723ce1722ca7b01c33",
+  "lean_modules": 27,
+  "exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lean_scope": "The complete new upper bound, formulated directly via conventional convexity on both binary and nonbinary phylogenetic trees. The two old lower bounds are cited, not Lean axioms or new theorems.",
+  "python_shapes_verified": 206993,
+  "published_lower_bounds": [
+    "https://arxiv.org/html/2606.06905v1#S6",
+    "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v31i4p42"
+  ],
+  "proof": "paper/proof.md",
+  "python_cmd": "python3 verification/replay.py",
+  "axiom_log": "verification/lean-check.txt"
+}

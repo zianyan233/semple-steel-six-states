@@ -1,0 +1,174 @@
+Lean (version 4.25.0, x86_64-unknown-linux-gnu, commit cdd38ac5115bdeec5f609e9126cce00f51ae88b3, Release)
+Compiling Branch.lean
+Compiling Closure.lean
+'SempleSix.Pattern.realizeFromPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.Tube.bridge' does not depend on any axioms
+'SempleSix.Tube.helly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.Tube.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.Pattern.sound' does not depend on any axioms
+'SempleSix.Pattern.clique_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.Pattern.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Lift.lean
+'SempleSix.Pattern.Lift.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.Tube.join' depends on axioms: [propext]
+'SempleSix.Tube.helly_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.Pattern.universal_of_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.Pattern.extend_avoiding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.Pattern.two_approaches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.Pattern.Lift.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling DP.lean
+'SempleSix.Branch.join_has' depends on axioms: [propext, Quot.sound]
+Compiling DPTools.lean
+Compiling DPTable.lean
+Compiling DPBases.lean
+'SempleSix.Branch.base_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling BranchModel.lean
+'SempleSix.Branch.base_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling GraphAddress.lean
+'SempleSix.addressTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+GraphAddress.lean:94:0: warning: automatically included section variable(s) unused in theorem `SempleSix.walkAddr_len`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+GraphAddress.lean:123:0: warning: automatically included section variable(s) unused in theorem `SempleSix.raw_prefix_of_addr`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'SempleSix.graph_adj_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.regionTube' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling GraphModel.lean
+'SempleSix.Pattern.realizeGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.card_internal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.Pattern.realizePhylogenetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ColorGraph.lean
+'SempleSix.EdgePaint.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling BranchCover.lean
+BranchCover.lean:246:0: warning: automatically included section variable(s) unused in theorem `SempleSix.Tree.cover_of_plan`:
+  [Fintype V]
+  [Fintype X]
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype X] [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'SempleSix.Tree.rooted_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling BaseGraph.lean
+'SempleSix.base_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ForestMatching.lean
+'SempleSix.ParentForest.color_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.ParentForest.five_of_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.ParentForest.five_of_highLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ThresholdArithmetic.lean
+'SempleSix.character_step' depends on axioms: [propext, Quot.sound]
+'SempleSix.eventual_of_five' depends on axioms: [propext, Quot.sound]
+'SempleSix.enough_eligible_or_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.large_color' depends on axioms: [propext, Quot.sound]
+Compiling Eligible.lean
+Eligible.lean:14:0: warning: automatically included section variable(s) unused in theorem `SempleSix.ParentForest.holds_prev`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Eligible.lean:26:0: warning: automatically included section variable(s) unused in theorem `SempleSix.ParentForest.degAt_anti`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Eligible.lean:200:21: warning: unused variable `hpos`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'SempleSix.ParentForest.degAt_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.ParentForest.card_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.ParentForest.degree_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.ParentForest.eligible_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling GraphParent.lean
+GraphParent.lean:60:38: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'SempleSix.Tree.adj_iff_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.Tree.degree_parent_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ParentGraph.lean
+ParentGraph.lean:49:44: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+ParentGraph.lean:76:12: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp [h̵e̵,̵ ̵(root x).mp he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SempleSix.ParentForest.graph_isTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.ParentForest.degree_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Contract.lean
+'SempleSix.ParentForest.Chosen.graphSmaller_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.ParentForest.Chosen.edge_proj_inj' depends on axioms: [propext, Quot.sound]
+Compiling ContractValence.lean
+'SempleSix.ParentForest.Chosen.smaller_deg_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.ParentForest.Chosen.cover_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.ParentForest.Chosen.fiber_card_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ContractLabels.lean
+ContractLabels.lean:12:0: warning: automatically included section variable(s) unused in theorem `SempleSix.ParentForest.Chosen.label_available`:
+  [DecidableEq X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ContractLabels.lean:87:0: warning: automatically included section variable(s) unused in theorem `SempleSix.ParentForest.Chosen.project_pins_sum`:
+  [DecidableEq X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'SempleSix.ParentForest.Chosen.removeLabel_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.ParentForest.Chosen.keep_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.ParentForest.Chosen.contract_valence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling ContractPaint.lean
+ContractPaint.lean:67:39: warning: This simp argument is unused:
+  Option.some.injEq
+
+Hint: Omit it from the simp argument list.
+  simp only [if_neg ha, if_neg hb,̵ ̵O̵p̵t̵i̵o̵n̵.̵s̵o̵m̵e̵.̵i̵n̵j̵E̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ContractPaint.lean:83:19: warning: This simp argument is unused:
+  Sym2.mk_isDiag_iff
+
+Hint: Omit it from the simp argument list.
+  simp [liftPaint,̵ ̵S̵y̵m̵2̵.̵m̵k̵_̵i̵s̵D̵i̵a̵g̵_̵i̵f̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'SempleSix.ParentForest.Chosen.liftPaint_count_none' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.ParentForest.Chosen.liftPaint_count_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.ParentForest.Chosen.liftPaint_eq' depends on axioms: [propext, Quot.sound]
+Compiling Ports.lean
+'SempleSix.ParentForest.Chosen.ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling SixStates.lean
+SixStates.lean:9:0: warning: automatically included section variable(s) unused in theorem `SempleSix.EdgePaint.rooted_model`:
+  [DecidableRel G.Adj]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableRel G.Adj] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'SempleSix.EdgePaint.six_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.EdgePaint.two_taxa' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling LiftGraph.lean
+'SempleSix.ParentForest.Chosen.projection_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.ParentForest.Chosen.lift_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Upper.lean
+'SempleSix.optimalPaint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Definition.lean
+'SempleSix.span_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SempleSix.upper_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 27 Lean modules, 58 axiom reports. Exit code 0.
+n=19 shapes=5098 expected=5098 forced_pairs=2678 sha256=c3e3002c379f7a9ecdf59ec6208ea9a5fd3cb09cc0ff7886157e1de67cdaed3c PASS (0.93s)
+n=20 shapes=11020 expected=11020 forced_pairs=6433 sha256=9d2ddcfbedf5ae0f4fb36f5132e4db36e2ca50f267148a2e8fdb88ced2f6ed25 PASS (1.94s)
+n=21 shapes=23846 expected=23846 forced_pairs=16404 sha256=bf36f743f8b687cc64d29b36f7bff081c75ac60d4ded0bbe42395afe951f6e4a PASS (4.78s)
+n=22 shapes=52233 expected=52233 forced_pairs=39335 sha256=fed57950f77dc507be220974dfd88f86a124f066f40ed44796e6cf4393015c24 PASS (12.06s)
+n=23 shapes=114796 expected=114796 forced_pairs=93862 sha256=db3399ba527c313ed54ee9195d3bdcb6816fa45207fbf06d6548ea89cf92d72c PASS (26.64s)

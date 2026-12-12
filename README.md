@@ -1,5 +1,7 @@
 # The six-state Semple–Steel threshold is 19
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25120741.svg)](https://doi.org/10.5281/zenodo.25120741)
+
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.25.0-4B5563)](lean/lean-toolchain)
 
 **Research note.** Every binary phylogenetic tree with $n\ge19$ labelled leaves is uniquely defined by $\lceil(n-3)/5\rceil$ convex characters, each with at most six states. The new upper bound, combined with two known lower bounds, gives **$n_6=19$**.

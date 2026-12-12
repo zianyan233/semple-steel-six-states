@@ -7,7 +7,7 @@ namespace SempleSix
 open SimpleGraph
 
 /-- An optimal proper cut-colouring in the given number of characters; the
-universal bag property is strictly stronger than unique tree reconstruction. -/
+universal bag property implies unique tree reconstruction. -/
 def OptimalPaint {V X : Type} [Fintype V] [Fintype X] (G : SimpleGraph V)
     [DecidableRel G.Adj] (hG : G.IsTree) (pin : X → V) : Prop := by
   classical

@@ -24,7 +24,7 @@ other $k-1$ states agree and **no third vertex shares all $k-1$**: its path
 from p would consist solely of colour c, impossible for a proper colouring
 except for the edge pq itself.
 
-Use a stronger invariant than uniqueness. In any host tree with the labels
+We use a host-tree invariant to prove uniqueness. In any host tree with the labels
 placed at arbitrary nodes (not necessarily distinct), assign a nonempty
 connected region $R_s$ to each state s so that same-colour distinct states
 have disjoint regions, and each label belongs to its prescribed regions.
